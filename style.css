@@ -1,0 +1,80 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: cursive;
+    color: white;
+}
+
+body {
+    background: #2c3e50;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    min-height: 100vh;
+    padding-top: 100px;
+}
+
+/* Weather box container */
+.box {
+    width: 90%;
+    max-width: 400px;
+    background: #34495e;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Input styling */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    color: black;
+}
+
+/* Button styling */
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    background: #1abc9c;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #16a085;
+}
+
+/* Weather info display */
+#weather {
+    margin-top: 30px;
+    text-align: left;
+}
+
+#weather p {
+    margin: 8px 0;
+    font-weight: 900;
+    font-size: 15px;
+}
+
+#weather p span {
+    font-weight: 100;
+}
+
+#weather p img {
+    height: 30px;
+    width: 30px;
+    vertical-align: middle;
+    margin-left: 10px;
+}
